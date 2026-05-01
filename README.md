@@ -1,0 +1,1 @@
+# FiveM-AFK-warning-resource-compatible-with-QBCore-ESX-ox_lib-and-standalone-servers.
