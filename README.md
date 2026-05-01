@@ -1,4 +1,4 @@
-# NEAM AFK System
+# AFK System
 
 FiveM AFK warning resource compatible with QBCore, ESX, ox_lib, and standalone servers.
 
